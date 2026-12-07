@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Prime Checker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Prime Checker</h1>
+      <div class="intro">
+        <h2>Welcome to Prime Checker</h2>
+        <p>
+          Welcome! This application helps you explore numbers and understand
+          their properties.
+        </p>
+        <p>
+          You can check whether a number is prime, find its factors, discover
+          the next prime number, or find the previous number.
+        </p>
+        <p>
+          <strong>Getting started:</strong>
+          Enter a whole number in this box below and select the operation you
+          want to perform.
+        </p>
+      </div>
+      <div class="card">
+        <input
+          id="n"
+          inputmode="numeric"
+          placeholder="Enter a whole number"
+          autocomplete="off"
+        />
+        <div class="row">
+          <button data-act="check">Is it prime?</button>
+          <button class="alt" data-act="factor">Factorize</button>
+          <button class="alt" data-act="next">Next prime</button>
+          <button class="alt" data-act="prev">Previous prime</button>
+        </div>
+        <div id="out" aria-live="polite"></div>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

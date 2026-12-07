@@ -1,0 +1,118 @@
+ .intro {
+  text-align: center;
+  margin-bottom: 25px;
+  line-height: 1.7;
+ }
+
+ .intro h2 {
+  color: #1d4ed8;
+  font-size: 24px;
+  margin-bottom: 12px;
+ }
+ .intro p {
+  color: #555;
+  font-size: 15px;
+ }
+
+
+
+      :root {
+        --bg: #fafaf9;
+        --fg: #1c1917;
+        --card: #fff;
+        --muted: #78716c;
+        --line: #e7e5e4;
+        --accent: #4f46e5;
+        --ok: #15803d;
+        --bad: #b91c1c;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #1c1917;
+          --fg: #fafaf9;
+          --card: #292524;
+          --muted: #a8a29e;
+          --line: #44403c;
+          --accent: #818cf8;
+          --ok: #4ade80;
+          --bad: #f87171;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 24px 16px;
+        background: var(--bg);
+        color: var(--fg);
+        font:
+          16px/1.5 system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 640px;
+        margin: 0 auto;
+      }
+      h1 {
+        margin: 0 0 4px;
+        font-size: 1.6rem;
+      }
+      p.sub {
+        margin: 0 0 20px;
+        color: var(--muted);
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid v r(--line);
+        border-radius: 12px;
+        padding: 16px;
+      }
+      input {
+        width: 100%;
+        padding: 12px;
+        font: inherit;
+        color: inherit;
+        background: var(--bg);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+      }
+      .row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 12px;
+      }
+      button {
+        padding: 10px 14px;
+        font: inherit;
+        color: #fff;
+        background: var(--accent);
+        border: 0;
+        border-radius: 8px;
+        cursor: pointer;
+      }
+      button.alt {
+        color: var(--fg);
+        background: transparent;
+        border: 1px solid var(--line);
+      }
+      #out {
+        margin-top: 16px;
+        min-height: 64px;
+        overflow-wrap: anywhere;
+      }
+      .big {
+        font-size: 1.4rem;
+        font-weight: 700;
+      }
+      .ok {
+        color: var(--ok);
+      }
+      .bad {
+        color: var(--bad);
+      }
+      .meta {
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
